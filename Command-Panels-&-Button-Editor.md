@@ -1,4 +1,4 @@
-# Command Panels & Button Editor - User Guide
+# User Guide
 
 ## Table of Contents
 1. [Overview](#overview)
