@@ -1,6 +1,3 @@
-# Elite Dangerous Keybind Setup (EDCoPilot)
-## Fixing “Missing Keybinds”
-
 This guide explains how to set up **Elite Dangerous keybinds** so **EDCoPilot** can detect and use them, and how to fix the common **“Missing Keybinds”** warning.
 
 ---
