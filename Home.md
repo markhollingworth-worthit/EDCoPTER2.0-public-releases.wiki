@@ -2,7 +2,7 @@ This document explains how to install and run the EDCoPTER desktop application a
 
 Installation (Windows)
 
-- Download the latest installer (EXE) from your project's Releases page.
+- Download the latest installer (EXE) from the project's Releases page.
 - Run the installer and follow the prompts (default install path recommended).
 - If prompted by Windows Defender / SmartScreen, choose "More info" → "Run anyway" if you trust this build.
 
