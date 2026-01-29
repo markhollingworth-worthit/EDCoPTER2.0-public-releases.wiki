@@ -1,7 +1,3 @@
-Welcome to the EDCoPTER2.0-public-releases wiki!
-
-# EDCoPTER Installation Guide
-
 ## Overview
 EDCoPTER is a desktop application for Elite Dangerous, powered by the EDCoPilot WebSocket. You must have EDCoPilot installed and running for EDCoPTER to function, but EDCoPilot is not required for the installation of EDCoPTER itself.
 
